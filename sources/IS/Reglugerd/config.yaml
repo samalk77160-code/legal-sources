@@ -2,7 +2,7 @@ api:
   auth: none
   base_url: https://island.is/api/graphql
   endpoints:
-    listing: GraphQL getRegulations (type: newest, paginated)
+    listing: "GraphQL getRegulations (type: newest, paginated)"
     detail: https://www.reglugerd.is/reglugerdir/allar/nr/{name}
   rate_limit:
     delay_seconds: 1.5
